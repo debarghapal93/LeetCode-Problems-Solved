@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0443-string-compression) |
+| [3248-snake-in-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/3248-snake-in-matrix) |
 | [3692-majority-frequency-characters](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/3692-majority-frequency-characters) |
 ## Two Pointers
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2540-minimum-common-value](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/2540-minimum-common-value) |
 | [2643-row-with-maximum-ones](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/2643-row-with-maximum-ones) |
+| [3248-snake-in-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/3248-snake-in-matrix) |
 ## Queue
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0067-add-binary) |
 | [1688-count-of-matches-in-tournament](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1688-count-of-matches-in-tournament) |
+| [3248-snake-in-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/3248-snake-in-matrix) |
 ## Brainteaser
 |  |
 | ------- |
