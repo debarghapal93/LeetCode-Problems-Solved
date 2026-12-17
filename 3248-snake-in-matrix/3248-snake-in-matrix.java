@@ -1,6 +1,6 @@
 class Solution {
     public int finalPositionOfSnake(int n, List<String> commands) {
-         int i=0;
+        int i=0;
         int j=0;
         for(int k=0;k<commands.size();k++){
             String s=commands.get(k);
