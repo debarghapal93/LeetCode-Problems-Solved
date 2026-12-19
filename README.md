@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0168-excel-sheet-column-title) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0014-longest-common-prefix) |
+| [0048-rotate-image](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0169-majority-element) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/2643-row-with-maximum-ones) |
