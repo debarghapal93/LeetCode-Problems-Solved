@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0169-majority-element) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0867-transpose-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0867-transpose-matrix) |
 | [1313-decompress-run-length-encoded-list](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1313-decompress-run-length-encoded-list) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2540-minimum-common-value](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/2540-minimum-common-value) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/2643-row-with-maximum-ones) |
 ## Bit Manipulation
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0067-add-binary) |
+| [0867-transpose-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1688-count-of-matches-in-tournament) |
 | [3248-snake-in-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/3248-snake-in-matrix) |
 ## Brainteaser
