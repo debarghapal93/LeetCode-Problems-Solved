@@ -7,7 +7,7 @@ class Solution {
             ans = ans * (rowIndex - i + 1);
             ans = ans / i;
             res.add((int)ans);
-        } 
+        }
         return res;
     }
 }
