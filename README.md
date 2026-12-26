@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0014-longest-common-prefix) |
 | [0048-rotate-image](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0088-merge-sorted-array) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0867-transpose-matrix) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/1688-count-of-matches-in-tournament) |
