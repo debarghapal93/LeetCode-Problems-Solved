@@ -24,7 +24,7 @@ class Solution {
                 ans.add(matrix[j][firstCol]);
             }
             firstCol++;
-        } 
+        }
         return ans;
     }
 }
