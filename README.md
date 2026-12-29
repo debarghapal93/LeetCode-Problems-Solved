@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0168-excel-sheet-column-title) |
@@ -172,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0075-sort-colors) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/debarghapal93/LeetCode-Problems-Solved/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
