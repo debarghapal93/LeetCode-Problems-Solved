@@ -1,21 +1,22 @@
 class Solution {
     public double myPow(double x, int n) {
-        long N = n;
-        if (N < 0) {
-            N = -N;
-        }
-        double result = power(x, N);
-        if (n < 0) {
-            return 1.0 / result;
-        }
-        return result;
-    }
-    private double power(double x, long n) {
-        if (n == 0) return 1.0;
-        double half = power(x, n / 2);
-        if (n % 2 == 0) {
-            return half * half;
-        }
-        return half * half * x;
+    //     long N = n;
+    //     if (N < 0) {
+    //         N = -N;
+    //     }
+    //     double result = power(x, N);
+    //     if (n < 0) {
+    //         return 1.0 / result;
+    //     }
+    //     return result;
+    // }
+    // private double power(double x, long n) {
+    //     if (n == 0) return 1.0;
+    //     double half = power(x, n / 2);
+    //     if (n % 2 == 0) {
+    //         return half * half;
+    //     }
+    //     return half * half * x;
+    return Math.pow(x, n);
     }
 }
