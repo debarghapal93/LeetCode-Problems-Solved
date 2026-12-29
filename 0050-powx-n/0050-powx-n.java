@@ -17,5 +17,5 @@ class Solution {
             return half * half;
         }
         return half * half * x;
-    } 
+    }
 }
