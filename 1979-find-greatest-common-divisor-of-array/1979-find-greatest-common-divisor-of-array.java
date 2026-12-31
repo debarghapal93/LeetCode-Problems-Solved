@@ -1,4 +1,3 @@
-// 
 class Solution {
     public int findGCD(int[] nums) {
         int small = nums[0];
